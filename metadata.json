@@ -1,0 +1,6 @@
+{
+  "name": "Dear Diana",
+  "description": "Dear Diana — dark low-poly isometric ARPG. Renjiro hunts the Pale Warlord who captured his daughter Diana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
